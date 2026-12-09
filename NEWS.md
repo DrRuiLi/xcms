@@ -2,6 +2,9 @@
 
 ## Changes in version 4.8.1
 
+- `CentWaveParam` `roiList` entries may give `rtmin` and `rtmax` instead of
+  `scmin` and `scmax`. Retention times are mapped to scan indices per file.
+
 - Fix issue with `refineChromPeaks()` and `MergeNeighboringPeaksParam` where in
   certain cases completely overlapping peaks were not merged (issue #825).
 
